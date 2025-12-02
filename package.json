@@ -1,0 +1,32 @@
+{
+  "name": "perceptron-micro",
+  "version": "1.0.0",
+  "description": "Perceptron landing page",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mattamano007/Perceptron-Micro.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/mattamano007/Perceptron-Micro/issues"
+  },
+  "homepage": "https://github.com/mattamano007/Perceptron-Micro#readme",
+  "dependencies": {
+    "framer-motion": "^12.23.25",
+    "lucide-react": "^0.555.0",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^5.1.1",
+    "vite": "^7.2.6"
+  }
+}
